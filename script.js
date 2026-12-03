@@ -26,12 +26,12 @@ const stores = {
     '분식':[item('tteok','떡볶이',5000,k(3,1)),item('dumpling','군만두',5000,k(3,2)),item('fishcake','어묵탕',5000,x(2,0)),item('fritter','야채튀김',4500,x(3,0))]
   },mission:[{id:'basic',qty:1},{id:'ramyeon',qty:1}]},
   chinese:{name:'홍반점',type:'중국집',description:'짜장면, 짬뽕, 탕수육을 파는 중국 음식점이에요.',color:'#b4473b',preview:[k(0,3),k(1,3),k(2,3)],categories:{
-    '면':[item('jajang','짜장면',7000,k(0,3),{best:true}),item('jjamppong','짬뽕',8500,k(1,3)),item('udoncn','중국식 우동',8000,k(2,1)),item('ganjajang','간짜장',8500,m(0,1))],
+    '면':[item('jajang','짜장면',7000,k(0,3),{best:true}),item('jjamppong','짬뽕',8500,k(1,3)),item('udoncn','중국식 우동',8000,fix(3,0)),item('ganjajang','간짜장',8500,m(0,1))],
     '밥':[item('friedrice','볶음밥',8000,k(3,3)),item('maporice','마파두부밥',9000,x(0,1)),item('shrimpfriedrice','새우볶음밥',9500,x(1,1))],
     '요리':[item('tangsuyuk','탕수육',16000,k(2,3)),item('dumplingcn','군만두',6000,k(3,2)),item('eggsoup','계란국',5500,x(2,1)),item('springroll','춘권',7000,x(3,1)),item('chilishrimp','칠리새우',18000,m(1,1))]
   },mission:[{id:'jajang',qty:1},{id:'tangsuyuk',qty:1}]},
   cafe:{name:'커피한잔',type:'카페',description:'커피와 음료, 케이크를 파는 카페예요. 따뜻한지 차가운지도 골라요.',color:'#74543e',preview:[b(0,0),b(3,0),b(2,1)],categories:{
-    '커피':[item('americano','아메리카노',4000,b(0,0),{temperature:true,best:true}),item('latte','카페라떼',4800,b(2,0),{temperature:true}),item('vanillalatte','아이스 바닐라 라떼',5500,b(2,0))],
+    '커피':[item('americano','아메리카노',4000,b(0,0),{temperature:true,best:true}),item('latte','카페라떼',4800,b(2,0),{temperature:true}),item('vanillalatte','아이스 바닐라 라떼',5500,m(2,1))],
     '음료':[item('smoothie','딸기 스무디',5800,b(0,1)),item('lemonade','레모네이드',5000,b(1,1)),item('matchalatte','아이스 말차 라떼',5500,x(0,2)),item('peachtea','복숭아 아이스티',5000,x(1,2)),item('grapefruitade','자몽에이드',5500,m(3,1))],
     '디저트':[item('chococake','초코 케이크',6000,b(2,1)),item('cheesecake','치즈 케이크',6000,b(3,1)),item('tiramisu','티라미수',6500,x(2,2)),item('croissant','크루아상',4000,x(3,2)),item('macaron','마카롱',3500,m(0,2)),item('waffle','과일 와플',6500,m(1,2))]
   },mission:[{id:'latte:차갑게',qty:1},{id:'cheesecake',qty:1}]},
@@ -79,7 +79,7 @@ const menuAdditions={
     '분식':[item('cheesetteok','치즈 떡볶이',6500,ex(1,0)),item('shrimpdumpling','새우만두',6000,ex(1,1))],
     '음료':[item('gimbapwater','생수',1500,sd(2,0)),item('gimbapcola','콜라',2000,sd(3,0)),item('gimbapjuice','오렌지 주스',3000,sd(0,1))]},
   chinese:{'면':[item('spicyjajang','매운 짜장면',8500,fix(2,0)),item('seafoodudon','해물 우동',9500,fix(3,0))],
-    '밥':[item('seafoodrice','해물볶음밥',10500,ex(0,1)),item('curryricecn','카레 돈까스밥',11000,ex(2,1))],
+    '밥':[item('seafoodrice','해물볶음밥',10500,x(1,1)),item('curryricecn','카레 돈까스밥',11000,ex(2,1))],
     '요리':[item('shrimpdumplingcn','새우 딤섬',7500,ex(1,1)),item('sweetshrimp','칠리새우 소',12000,m(1,1))],
     '사이드·음료':[item('cncoleslaw','양배추 샐러드',3500,sd(2,2)),item('cncola','콜라',2000,sd(3,0)),item('cnwater','생수',1500,sd(2,0)),item('cnorange','오렌지 주스',3000,sd(0,1))]},
   cafe:{'커피':[item('icedcoffee','아이스 커피',4500,sd(1,0)),item('mocha','아이스 카페모카',5500,fix(0,1)),item('caramellatte','아이스 카라멜 라떼',5500,fix(3,3))],
@@ -93,7 +93,7 @@ const menuAdditions={
   chicken:{'치킨':[item('spicyboneless','매콤 순살치킨',20500,ex(3,2)),item('chickentenders','치킨텐더',9000,ex(0,0)),item('honeychicken','허니 치킨',19500,n(0,2))],
     '사이드·음료':[item('chickencoleslaw','코울슬로',3000,sd(2,2)),item('chickencorn','콘샐러드',3000,sd(1,2)),item('chickenhash','해시브라운',3500,sd(3,2)),item('chickenwater','생수',1500,sd(2,0)),item('chickenicedtea','아이스티',3000,sd(0,0)),item('chickenorange','오렌지 주스',3500,sd(0,1))]},
   japanese:{'초밥':[item('eggsushi','계란초밥',9500,ex(1,3)),item('salmonplate','연어 사시미',17000,ex(2,3))],
-    '면·밥':[item('porkramen','차슈 라멘',12000,ex(3,3)),item('teriyakidon','치킨 데리야키 덮밥',11000,ex(0,3)),item('coldjpnoodles','냉모밀 특선',10500,ex(2,0))],
+    '면·밥':[item('porkramen','차슈 라멘',12000,ex(3,3)),item('teriyakidon','치킨 데리야키 덮밥',11000,ex(0,3)),item('coldjpnoodles','냉모밀 특선',10500,m(3,3))],
     '사이드':[item('shrimpgyoza','새우 만두',6500,ex(1,1)),item('jpsalad','그린 샐러드',4500,sd(0,2))],
     '음료':[item('jpwater','생수',1500,sd(2,0)),item('jpicedtea','아이스티',3000,sd(0,0)),item('jporange','오렌지 주스',3500,sd(0,1))]},
   bakery:{'빵':[item('cheesegarlictoast','치즈 마늘빵',4800,ex(2,2)),item('chococookiebread','초코칩 쿠키',3200,sd(0,3))],
@@ -112,6 +112,109 @@ const menuAdditions={
 for(const [store,categories] of Object.entries(menuAdditions))for(const [category,items] of Object.entries(categories)){
   (stores[store].categories[category]??=[]).push(...items);
 }
+(stores.gimbap.categories['식사'] ??= []).push(
+  item('gimbap-k33', '계란볶음밥', 6500, k(3,3)),
+  item('gimbap-x11', '새우볶음밥', 7500, x(1,1))
+);
+(stores.gimbap.categories['분식'] ??= []).push(
+  item('gimbap-n13', '새우튀김', 4500, n(1,3)),
+  item('gimbap-sd32', '해시브라운', 2500, sd(3,2))
+);
+(stores.gimbap.categories['음료'] ??= []).push(
+  item('gimbap-x12', '복숭아 아이스티', 3000, x(1,2)),
+  item('gimbap-sa03', '사과주스', 3000, sa(0,3))
+);
+(stores.chinese.categories['요리'] ??= []).push(
+  item('chinese-ex32', '깐풍기', 16500, ex(3,2)),
+  item('chinese-n13', '새우튀김', 11000, n(1,3))
+);
+(stores.chinese.categories['사이드·음료'] ??= []).push(
+  item('chinese-sd12', '옥수수샐러드', 3000, sd(1,2)),
+  item('chinese-b11', '레모네이드', 3500, b(1,1)),
+  item('chinese-sd11', '포도에이드', 3500, sd(1,1)),
+  item('chinese-sa31', '과일샐러드', 4500, sa(3,1))
+);
+(stores.cafe.categories['샌드위치'] ??= []).push(
+  item('cafe-br21', '햄치즈 샌드위치', 6500, br(2,1)),
+  item('cafe-br31', '에그 샌드위치', 6000, br(3,1))
+);
+(stores.cafe.categories['디저트'] ??= []).push(
+  item('cafe-br02', '초코머핀', 3800, br(0,2)),
+  item('cafe-br22', '스콘', 3500, br(2,2)),
+  item('cafe-br33', '시나몬롤', 4300, br(3,3)),
+  item('cafe-br12', '글레이즈도넛', 3000, br(1,2))
+);
+(stores.burger.categories['사이드'] ??= []).push(
+  item('burger-m23', '치즈볼', 4000, m(2,3)),
+  item('burger-n13', '새우튀김', 4500, n(1,3))
+);
+(stores.burger.categories['음료·디저트'] ??= []).push(
+  item('burger-b11', '레모네이드', 3500, b(1,1)),
+  item('burger-sd11', '포도에이드', 3500, sd(1,1)),
+  item('burger-ic01', '바닐라콘', 2500, ic(0,1)),
+  item('burger-sd13', '초코 브라우니', 3800, sd(1,3))
+);
+(stores.pizza.categories['사이드·음료'] ??= []).push(
+  item('pizza-x33', '치킨윙', 5500, x(3,3)),
+  item('pizza-x13', '어니언링', 3500, x(1,3)),
+  item('pizza-sd12', '콘샐러드', 3000, sd(1,2)),
+  item('pizza-b11', '레모네이드', 3500, b(1,1)),
+  item('pizza-sd11', '포도에이드', 3500, sd(1,1)),
+  item('pizza-m32', '치즈스틱', 4000, m(3,2))
+);
+(stores.chicken.categories['사이드·음료'] ??= []).push(
+  item('chicken-m32', '치즈스틱', 3500, m(3,2)),
+  item('chicken-k32', '군만두', 4000, k(3,2)),
+  item('chicken-ex10', '치즈떡볶이', 5500, ex(1,0)),
+  item('chicken-b23', '치킨너겟', 3500, b(2,3)),
+  item('chicken-b11', '레모네이드', 3500, b(1,1)),
+  item('chicken-sd11', '포도에이드', 3500, sd(1,1))
+);
+(stores.japanese.categories['면·밥'] ??= []).push(
+  item('japanese-ex21', '카레돈까스', 10500, ex(2,1)),
+  item('japanese-x11', '새우볶음밥', 8500, x(1,1))
+);
+(stores.japanese.categories['사이드'] ??= []).push(
+  item('japanese-x30', '야채튀김', 4000, x(3,0)),
+  item('japanese-x20', '어묵탕', 5000, x(2,0))
+);
+(stores.japanese.categories['음료'] ??= []).push(
+  item('japanese-sa03', '사과주스', 3000, sa(0,3)),
+  item('japanese-b11', '레모네이드', 3500, b(1,1))
+);
+(stores.bakery.categories['디저트'] ??= []).push(
+  item('bakery-m02', '마카롱', 3500, m(0,2)),
+  item('bakery-x22', '티라미수', 5500, x(2,2)),
+  item('bakery-b31', '치즈케이크', 5800, b(3,1))
+);
+(stores.bakery.categories['음료'] ??= []).push(
+  item('bakery-sd31', '핫초코', 4500, sd(3,1)),
+  item('bakery-b01', '딸기 스무디', 5000, b(0,1)),
+  item('bakery-b30', '따뜻한 카페라떼', 4500, b(3,0))
+);
+(stores.salad.categories['수프·곁들임'] ??= []).push(
+  item('salad-br31', '에그 샌드위치', 6000, br(3,1)),
+  item('salad-br00', '크루아상', 3500, br(0,0)),
+  item('salad-n11', '마늘빵', 3000, n(1,1))
+);
+(stores.salad.categories['음료'] ??= []).push(
+  item('salad-b01', '딸기 스무디', 5000, b(0,1)),
+  item('salad-b11', '레모네이드', 4500, b(1,1))
+);
+(stores.salad.categories['디저트'] ??= []).push(
+  item('salad-sd33', '플레인요거트', 3500, sd(3,3))
+);
+(stores.icecream.categories['특별 디저트'] ??= []).push(
+  item('icecream-m12', '과일와플', 6500, m(1,2)),
+  item('icecream-m02', '마카롱', 3500, m(0,2)),
+  item('icecream-br02', '초코머핀', 3500, br(0,2))
+);
+(stores.icecream.categories['음료'] ??= []).push(
+  item('icecream-x23', '딸기 셰이크', 5000, x(2,3)),
+  item('icecream-b11', '레모네이드', 4000, b(1,1)),
+  item('icecream-sd31', '핫초코', 4500, sd(3,1))
+);
+
 stores.convenience={name:'무인편의점',type:'무인 간식·문구점',description:'아이스크림, 과자, 음료, 문구와 완구를 골라요. 상품과 가격은 매장마다 달라요.',color:'#385f9f',preview:[us(0,0),us(3,2),us(0,3)],categories:{
   '아이스크림':[item('icebar','초코 아이스크림 바',1500,us(0,0),{best:true}),item('fruitbar','과일 아이스바',1000,us(1,0)),item('icesandwich','아이스크림 샌드',2000,us(2,0)),item('icecone','아이스크림 콘',2500,us(3,0))],
   '과자·젤리':[item('chips','감자칩',2000,us(0,1)),item('gummies','곰젤리',1500,us(1,1)),item('chocobar','초콜릿 바',2000,us(2,1)),item('crackers','크래커',1500,us(3,1)),item('fruitjelly','과일 젤리컵',2500,co(0,1)),item('cookiepack','포장 초코칩 쿠키',2000,fix(1,3))],
@@ -185,7 +288,7 @@ function allItems(){return Object.values(stores[state.store]?.categories||{}).fl
 function findItem(id){return allItems().find(x=>x.id===id)}
 function foodArt(p,cls=''){
   if(p.cols===1&&p.rows===1)return `<span class="food-art single-art ${cls}" aria-hidden="true" style="--sheet:url('assets/${p.sheet}?v=17')"></span>`;
-  const inset=p.cols===4&&p.rows===4?0.04:0;
+  const inset=p.cols===4&&p.rows===4?0.009:0;
   const scale=1+inset*2;
   const x=(p.col*scale+inset)/(p.cols*scale-1)*100;
   const y=(p.row*scale+inset)/(p.rows*scale-1)*100;
